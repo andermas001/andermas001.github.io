@@ -64,44 +64,44 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Student, Data Science.\n\nLinked In\n\n\n\nLearning more about data science and programming.\n\n\nData based decision making\n\n\n\nAi, machine learning, SQL, Python, Rust, Web Development, C#, Quarto\n\n\n\n\n2023, 2026 __ Brigham Young University - Idaho__\n2026 - now __ Brigham Young University __\n\nMajor: BS Data Science\n\n\n\n\n2022 Player, Football State Championship, UT\n\n\n\n\n\n\n2026 2026 DS 250 course work.\n2026 2026 STAT 230\netc.\n\n\n\n2026 Transaction Coordinator for Real Estate agent\n\n\n\n\n2023-2025 __ Santa Catarina __, Brazil\n\nFull Time Mission\nConnecting to people\nFluent in Portuguese"
   },
   {
     "objectID": "resume.html#currently",
     "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Learning more about data science and programming.\n\n\nData based decision making\n\n\n\nAi, machine learning, SQL, Python, Rust, Web Development, C#, Quarto"
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "2023, 2026 __ Brigham Young University - Idaho__\n2026 - now __ Brigham Young University __\n\nMajor: BS Data Science"
   },
   {
     "objectID": "resume.html#awards",
     "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
+    "text": "2022 Player, Football State Championship, UT"
   },
   {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#works",
+    "href": "resume.html#works",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
+    "text": "2026 2026 DS 250 course work.\n2026 2026 STAT 230\netc.\n\n\n\n2026 Transaction Coordinator for Real Estate agent"
   },
   {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#service",
+    "href": "resume.html#service",
+    "title": "Mason Anderson - Data Science Portfolio",
     "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "2023-2025 __ Santa Catarina __, Brazil\n\nFull Time Mission\nConnecting to people\nFluent in Portuguese"
   },
   {
     "objectID": "Competition/project1.html",
@@ -231,7 +231,84 @@
     "href": "Full_Stack/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Hiking is quite a popular hobby, but not all hiking is equall. Some trails see a lot of popularity, activity and can be considered more well liked then others. But the question I have today is can you find a way to measure and reason why these trails are more popular then others? A little sneak peak would show that Channel Islands National Park is the Gold stanard of National Parks.\nWe will be looking at several variables and attributes of hiking trails and compairing them to a hike’s rating to see if we can discover the reasoning behind a trail’s success.",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#can-you-quantify-popularity",
+    "href": "Full_Stack/project1.html#can-you-quantify-popularity",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Hiking is quite a popular hobby, but not all hiking is equall. Some trails see a lot of popularity, activity and can be considered more well liked then others. But the question I have today is can you find a way to measure and reason why these trails are more popular then others? A little sneak peak would show that Channel Islands National Park is the Gold stanard of National Parks.\nWe will be looking at several variables and attributes of hiking trails and compairing them to a hike’s rating to see if we can discover the reasoning behind a trail’s success.",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#spring-cleaning-already",
+    "href": "Full_Stack/project1.html#spring-cleaning-already",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "Spring cleaning Already?",
+    "text": "Spring cleaning Already?\nAs always the first step towards data analysis is cleaning and preparing our data, and this case is no different. we first want to prepare charcter variable by turning them into factors to be easier to run in the model, then we filter cases where mean rating = 0, as these cases can disrupt the model and cause unreliabel results. And this is America, so let’s use units we’re familiar with ie. miles and feet.\n\n\nShow the code\n#packages\nlibrary(tidyverse)\nlibrary(httr2)\nlibrary(emmeans)\nlibrary(car)\nlibrary(broom)\nlibrary(jsonlite)\nlibrary(knitr)\nlibrary(scales)\n\n\n\n\nShow the code\nrel_path &lt;- \"../data/all_trails.json\"\n\ntrails_raw &lt;- fromJSON(rel_path) %&gt;% as_tibble()\n\ntrails &lt;- trails_raw %&gt;%\n    filter(1 &lt;= average_rating) %&gt;%\n    mutate( length_miles = length_meters / 1609.344,\n    elevation_gain_ft = elevation_gain_meters * 3.28084,\n    park_name = factor(park_name), \n    route_type = factor(route_type) ) \n        \n\nn_dropped &lt;- nrow(trails_raw) - nrow(trails)\n\n\n## Building The Model\n\n\nShow the code\nmod &lt;- lm(average_rating ~ park_name + length_miles + elevation_gain_ft  \n+ difficulty_rating+ has_waterfall + has_wildlife \n+ route_type * has_views, data = trails)\n\ndiff_corelation &lt;- cor(trails[, c(\"difficulty_rating\", \"length_miles\", \"elevation_gain_ft\")],\n    use = \"complete.obs\")\n\n\nBefore settling on the model We need to determine if difficulty should stay in the model:\n\n\nShow the code\nmod_without &lt;- lm(average_rating ~ park_name + length_miles + elevation_gain_ft + has_waterfall + has_wildlife +  route_type * has_views, data = trails)\n\nmod_with &lt;- update(mod_without, . ~ . + difficulty_rating)\n\nkable(vif(mod_with), caption = \"VIF verification\")\n\n\n\nVIF verification\n\n\n\nGVIF\nDf\nGVIF^(1/(2*Df))\n\n\n\n\npark_name\n2.132653\n57\n1.006666\n\n\nlength_miles\n3.255778\n1\n1.804378\n\n\nelevation_gain_ft\n4.081121\n1\n2.020178\n\n\nhas_waterfall\n1.133445\n1\n1.064634\n\n\nhas_wildlife\n1.155172\n1\n1.074789\n\n\nroute_type\n165.711333\n2\n3.587881\n\n\nhas_views\n2.786065\n1\n1.669151\n\n\ndifficulty_rating\n1.619944\n1\n1.272770\n\n\nroute_type:has_views\n197.110484\n2\n3.746946\n\n\n\n\n\nShow the code\nkable(anova(mod_without, mod_with), caption = \"Sum of Squares\")\n\n\n\nSum of Squares\n\n\nRes.Df\nRSS\nDf\nSum of Sq\nF\nPr(&gt;F)\n\n\n\n\n3130\n745.2854\nNA\nNA\nNA\nNA\n\n\n3129\n732.6091\n1\n12.67625\n54.14072\n0\n\n\n\n\n\nShow the code\naic &lt;- AIC(mod_without, mod_with)\nbIC &lt;- BIC(mod_without, mod_with)\nkable(summary(mod_without)$adj.r.squared - summary(mod_with)$adj.r.squared, caption = \"Difference of Least Squares (without - with)\")\n\n\n\nDifference of Least Squares (without - with)\n\n\nx\n\n\n\n\n-0.0144853\n\n\n\n\n\nShow the code\nem_w_o &lt;-  emmeans(mod_without, ~ park_name)\nem_w &lt;- emmeans(mod_with, ~ park_name)\n\nsummary &lt;- summary(mod_with)$coefficients[\"difficulty_rating\", ]\n\n\nDifficulty: after running some tests such as vif and compairing models with and without, it is reasonable to keep difficulty in as vif is not greater then 5 and it helps contribute towards a lower least squared error.\nThe attributes we chose include Park name, length of trail, elevation gain, difficulty, route type and weather or not the trail has waterfalls, wildflife or scenic views.\nThe reasoning as to why we included these values is as follows:\n\npark name: this is to establish the leaderboard and help start comparisons\nLength and elevation gain: help separate the rating of the actual trail from what the hiker experiences physically.\nwaterfalls, wildlife, and views: show whether the rating is influenced by external features and not only the physical trail.\nRoute type: lets us test whether a specific route type combined with views changes a trail’s rating.\nDifficulty: Help determine if the difficulty of a hike influences how hikers rate the hike",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#does-the-interaction-belong",
+    "href": "Full_Stack/project1.html#does-the-interaction-belong",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "Does the Interaction Belong?",
+    "text": "Does the Interaction Belong?\nTo check the interaction, we use a Type II ANOVA, which tells us whether route type and “has views” together are statistically meaningful in the model. We’ll test at \\alpha = 0.05.\n\n\nShow the code\ncar::Anova(mod, type = 'II') %&gt;% kable(caption = \"Type II ANOVA\")\n\n\n\nType II ANOVA\n\n\n\nSum Sq\nDf\nF value\nPr(&gt;F)\n\n\n\n\npark_name\n51.9336356\n57\n3.891411\n0.0000000\n\n\nlength_miles\n0.3979909\n1\n1.699834\n0.1924056\n\n\nelevation_gain_ft\n2.3596105\n1\n10.077982\n0.0015151\n\n\ndifficulty_rating\n12.6762505\n1\n54.140723\n0.0000000\n\n\nhas_waterfall\n3.7680029\n1\n16.093276\n0.0000617\n\n\nhas_wildlife\n0.9439737\n1\n4.031746\n0.0447375\n\n\nroute_type\n5.7651857\n2\n12.311658\n0.0000047\n\n\nhas_views\n4.1852502\n1\n17.875355\n0.0000243\n\n\nroute_type:has_views\n1.3223618\n2\n2.823927\n0.0595236\n\n\nResiduals\n732.6091208\n3129\nNA\nNA\n\n\n\n\n\nFor the interaction, the Type II test gives an F statistic of 2.824 and a p-value of 0.0595. Since this is above our significance level, we fail to reject the null and cannot conclude that the interaction is statistically significant. For now we’ll keep the interaction in the model so we can keep exploring the connection.",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#different-trails-different-tails",
+    "href": "Full_Stack/project1.html#different-trails-different-tails",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "Different trails? Different tails?",
+    "text": "Different trails? Different tails?\nTo see whether route types differ from each other once the other features are held constant, we compare them pairwise with a Tukey adjustment, using \\alpha = 0.05. (Because of the interaction, these means are averaged over trails with and without views.)\n\n\nShow the code\nemm_route &lt;- emmeans(mod, ~ route_type)\nas_tibble(emm_route) %&gt;% kable(caption = \"Adjusted mean rating by route type\")\n\n\n\nAdjusted mean rating by route type\n\n\nroute_type\nemmean\nSE\ndf\nlower.CL\nupper.CL\n\n\n\n\nloop\n4.291250\n0.0329477\n3129\n4.226649\n4.355851\n\n\nout and back\n4.210852\n0.0310868\n3129\n4.149899\n4.271804\n\n\npoint to point\n4.491240\n0.0667544\n3129\n4.360353\n4.622127\n\n\n\n\n\nShow the code\npairs(emm_route, adjust = \"tukey\") %&gt;% as_tibble() %&gt;% kable(caption = \"Tukey Adjusted PairWise Comparison\")\n\n\n\nTukey Adjusted PairWise Comparison\n\n\n\n\n\n\n\n\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nloop - out and back\n0.0803985\n0.0304880\n3129\n2.637059\n0.0228638\n\n\nloop - point to point\n-0.1999902\n0.0672435\n3129\n-2.974120\n0.0083224\n\n\nout and back - point to point\n-0.2803888\n0.0659403\n3129\n-4.252160\n0.0000647\n\n\n\n\n\nThe comparison we care about most is loop vs. out and back. The adjusted mean difference is 0.0804 with a p-value of 0.0229, so the difference is statistically significant at \\alpha = 0.05.\nTo find the most popular route type overall, point-to-point trails have the highest estimated marginal mean. Compared to out and back, the difference is 0.2804 (p &lt; 0.0001), and compared to loops it is 0.2000 (p = 0.0083). Both are significant with the Tukey adjustment. So, holding other factors constant, point-to-point trails are the crowd favorite, and the difference is statistically significant against both of the other route types.",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#complexity-or-scenery",
+    "href": "Full_Stack/project1.html#complexity-or-scenery",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "complexity or scenery?",
+    "text": "complexity or scenery?\nNext we want to know whether external factors and the ambiance of the trail influence its rating. That includes waterfalls, wildlife, and views.\n\n\nShow the code\nemmeans(mod, ~ has_waterfall) %&gt;% pairs(reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"Waterfall effect\")\n\n\n\nWaterfall effect\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\n0.0972656\n0.0242458\n3129\n4.011643\n6.17e-05\n\n\n\n\n\nShow the code\nemmeans(mod, ~ has_wildlife) %&gt;% pairs(reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"Wildlife effect\")\n\n\n\nWildlife effect\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\n0.0392208\n0.019533\n3129\n2.007921\n0.0447375\n\n\n\n\n\nFor trails with waterfalls, the mean difference is 0.0973, meaning that holding other factors constant, trails with waterfalls are rated higher by 0.0973 on average. This is statistically significant (p &lt; 0.0001 against \\alpha = 0.05).\nFor trails with wildlife, the mean difference is 0.0392. Like waterfalls, the difference is statistically significant, but only just (p = 0.0447).\nFor views, we included the interaction between route type and views, so we break the results down by route type:\n\n\nShow the code\nemm_views &lt;- emmeans(mod, ~ has_views | route_type)\n\npairs(emm_views, reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"view effects for each route\")\n\n\n\nview effects for each route\n\n\n\n\n\n\n\n\n\n\n\ncontrast\nroute_type\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\nloop\n0.0918290\n0.0470758\n3129\n1.9506612\n0.0511865\n\n\nTRUE - FALSE\nout and back\n0.1738484\n0.0393687\n3129\n4.4159054\n0.0000104\n\n\nTRUE - FALSE\npoint to point\n-0.1070206\n0.1230294\n3129\n-0.8698786\n0.3844335\n\n\n\n\n\nShow the code\nemmip(mod, route_type ~ has_views, CIs = TRUE) + labs(\n    title = \"Do views help every route type equally?\",\n    x = \"Trail has views\",\n    y = \"Adjusted mean rating\",\n    color = \"Route type\"\n  ) +\n    theme_minimal()\n\n\n\n\n\n\n\n\n\nAs we can see, the results vary by route type:\n\nLoop: the mean difference is 0.0918, but the p-value (0.0512) is just above our significance level, so we can’t conclude the difference is non-zero.\nOut and back: the mean difference is 0.1738 with p &lt; 0.0001. This is statistically significant, so a view can increase the mean rating of out-and-back trails, holding other variables constant.\nPoint to point: the mean difference is -0.1070 with p = 0.3844, which is not statistically significant.\n\nAfter looking at the external factors, views can be quite influential but aren’t consistent across route types. Of the other factors, waterfalls have the larger mean difference and boost ratings. With a mean difference of 0.0973, waterfalls are the most meaningful external factor for mean rating.",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#the-real-best-park",
+    "href": "Full_Stack/project1.html#the-real-best-park",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "The Real Best Park",
+    "text": "The Real Best Park\nWhen we look at the raw mean rating by park, there can be bias from differences in trail difficulty and length. We want to find the best park while holding those trail factors constant, so we use the adjusted means from the model.\n\n\nShow the code\nmin_trails &lt;- 15\ngold_name &lt;- \"Channel Islands National Park\"\nn_by_park &lt;- trails %&gt;% count(park_name, name = \"n_trails\")\n\nemm_park &lt;- emmeans(mod, ~ park_name) %&gt;%\n  as_tibble() %&gt;%\n  left_join(n_by_park, by = \"park_name\") %&gt;%\n  mutate(park_short = str_squish(str_remove(park_name, \"\\\\s*National Park$\"))) %&gt;%\n  arrange(desc(emmean))\n\nemm_ranked  &lt;- emm_park %&gt;% filter(n_trails &gt; min_trails)\ntop_overall &lt;- slice(emm_park, 1)\ngold        &lt;- filter(emm_park, park_name == gold_name)\n\n\n\n\nShow the code\nemm_park %&gt;%\n  select(park_short, n_trails, emmean, lower.CL, upper.CL) %&gt;%\n  slice_head(n = 5) %&gt;%\n  kable(\n    digits = 2,\n    col.names = c(\"Park\", \"Trails\", \"Adj. mean\", \"Lower CI\", \"Upper CI\"),\n    caption = \"Top 5 parks before filtering by number of trails\"\n  )\n\n\n\nTop 5 parks before filtering by number of trails\n\n\nPark\nTrails\nAdj. mean\nLower CI\nUpper CI\n\n\n\n\nFort Pickens\n2\n4.78\n4.11\n5.45\n\n\nWolf Trap\n1\n4.78\n3.83\n5.73\n\n\nKenai Fjords\n2\n4.76\n4.09\n5.44\n\n\nDry Tortugas\n1\n4.65\n3.70\n5.60\n\n\nChannel Islands\n20\n4.62\n4.40\n4.83\n\n\n\n\n\n\n\nShow the code\nggplot(emm_ranked,\n       aes(x = emmean, y = reorder(park_short, emmean),\n           color = park_name == gold_name)) +\n  geom_pointrange(aes(xmin = lower.CL, xmax = upper.CL)) +\n  scale_color_manual(values = c(\"grey40\", \"#1b7f5c\"), guide = \"none\") +\n  scale_y_discrete(labels = label_wrap(28)) +\n  labs(\n    title = \"Adjusted mean rating by national park\",\n    subtitle = paste0(\"Parks with more than \", min_trails,\n    \" trails; length, elevation, and trail features held constant\"),\n    x = \"Adjusted mean rating\",\n    y = NULL\n  ) +\n  theme_minimal()\n\n\n\n\n\n\n\n\n\n\n\nShow the code\n# Channel Islands compared to the average park (effect contrast)\ncontrast(emmeans(mod, ~ park_name), \"eff\") %&gt;%\n  as_tibble() %&gt;%\n  filter(contrast == paste(gold_name, \"effect\")) %&gt;%\n  kable(digits = 4, caption = \"Channel Islands vs. the average park\")\n\n\n\nChannel Islands vs. the average park\n\n\n\n\n\n\n\n\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nChannel Islands National Park effect\n0.2856\n0.1092\n3129\n2.6168\n0.0398\n\n\n\n\n\nSeveral parks could claim to be the best. Looking at the full table, Fort Pickens has the highest adjusted mean at 4.78, but its confidence interval overlaps with several other parks. When we say “best park,” we want a park with plenty of trails (more than 15) and consistency (a narrow confidence interval). By that standard, Channel Islands National Park can be considered the gold standard of the national parks. It has a wide variety of trails (20) while maintaining a high adjusted mean rating (4.62).",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html#assumptions-what-assumptions",
+    "href": "Full_Stack/project1.html#assumptions-what-assumptions",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "ASSUMPTIONS? What Assumptions?",
+    "text": "ASSUMPTIONS? What Assumptions?\nWhen we fit a model we get a lot of numbers, and we lean on them for several decisions, like p-values, F-statistics, and means. But can we trust those numbers? Let’s check the assumptions behind the model.\n\n\nShow the code\npar(mfrow = c(2, 2))\nplot(mod)\n\n\n\n\n\n\n\n\n\nLinearity. The residuals vs. fitted plot should show no clear pattern or curve around zero. Ours is roughly flat, so we can assume the linearity assumption is met.\nIndependence. Independence is quite the assumption, since it depends more on context than on numbers. In this case it’s unlikely we fully meet it. Many ratings are user submitted, and trails in the same national park can be influenced by other trails and shared factors. For example, if one trail in a national park has views, it’s likely other trails in that park have views too.\nNormality. The normality assumption is not reasonably met. The Q-Q plot, which we use to check normality, shows left-skewed residuals: the points dip to about -7 at the start of the plot and then follow the line.\nEqual variance. To check equal variance we look at the fitted vs. residual plot again, this time at the spread of the points. The spread shows wider variance towards the center, meaning equal variance is questionable.\n\n\n\n\n\n\nWarning\n\n\n\nBecause the normality and independence assumptions are likely violated, we should be cautious when making predictions for single trails, when interpreting p-values near the cutoff, and when comparing small differences between parks.",
     "crumbs": [
       "Full Stack",
       "Project 1"
@@ -295,9 +372,86 @@
   {
     "objectID": "Story_Telling/project1.html",
     "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
+    "title": "Mapping the wild",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Hiking is quite a popular hobby, but not all hiking is equall. Some trails see a lot of popularity, activity and can be considered more well liked then others. But the question I have today is can you find a way to measure and reason why these trails are more popular then others? A little sneak peak would show that Channel Islands National Park is the Gold stanard of National Parks.\nWe will be looking at several variables and attributes of hiking trails and compairing them to a hike’s rating to see if we can discover the reasoning behind a trail’s success.",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#can-you-quantify-popularity",
+    "href": "Story_Telling/project1.html#can-you-quantify-popularity",
+    "title": "Mapping the wild",
+    "section": "",
+    "text": "Hiking is quite a popular hobby, but not all hiking is equall. Some trails see a lot of popularity, activity and can be considered more well liked then others. But the question I have today is can you find a way to measure and reason why these trails are more popular then others? A little sneak peak would show that Channel Islands National Park is the Gold stanard of National Parks.\nWe will be looking at several variables and attributes of hiking trails and compairing them to a hike’s rating to see if we can discover the reasoning behind a trail’s success.",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#spring-cleaning-already",
+    "href": "Story_Telling/project1.html#spring-cleaning-already",
+    "title": "Mapping the wild",
+    "section": "Spring cleaning Already?",
+    "text": "Spring cleaning Already?\nAs always the first step towards data analysis is cleaning and preparing our data, and this case is no different. we first want to prepare charcter variable by turning them into factors to be easier to run in the model, then we filter cases where mean rating = 0, as these cases can disrupt the model and cause unreliabel results. And this is America, so let’s use units we’re familiar with ie. miles and feet.\n\n\nCode\n#packages\nlibrary(tidyverse)\nlibrary(httr2)\nlibrary(emmeans)\nlibrary(car)\nlibrary(broom)\nlibrary(jsonlite)\nlibrary(knitr)\nlibrary(scales)\n\n\n\n\nCode\nrel_path &lt;- \"../data/all_trails.json\"\n\n\ntrails_raw &lt;- fromJSON(rel_path) %&gt;% as_tibble()\n\ntrails &lt;- trails_raw %&gt;%\n    filter(1 &lt;= average_rating) %&gt;%\n    mutate( length_miles = length_meters / 1609.344,\n    elevation_gain_ft = elevation_gain_meters * 3.28084,\n    park_name = factor(park_name), \n    route_type = factor(route_type) ) \n        \n\nn_dropped &lt;- nrow(trails_raw) - nrow(trails)\n\n\n## Building The Model\n\n\nCode\nmod &lt;- lm(average_rating ~ park_name + length_miles + elevation_gain_ft  \n+ difficulty_rating+ has_waterfall + has_wildlife \n+ route_type * has_views, data = trails)\n\ndiff_corelation &lt;- cor(trails[, c(\"difficulty_rating\", \"length_miles\", \"elevation_gain_ft\")],\n    use = \"complete.obs\")\n\n\nBefore settling on the model We need to determine if difficulty should stay in the model:\n\n\nCode\nmod_without &lt;- lm(average_rating ~ park_name + length_miles + elevation_gain_ft + has_waterfall + has_wildlife +  route_type * has_views, data = trails)\n\nmod_with &lt;- update(mod_without, . ~ . + difficulty_rating)\n\nkable(vif(mod_with), caption = \"VIF verification\")\n\n\n\nVIF verification\n\n\n\nGVIF\nDf\nGVIF^(1/(2*Df))\n\n\n\n\npark_name\n2.132653\n57\n1.006666\n\n\nlength_miles\n3.255778\n1\n1.804378\n\n\nelevation_gain_ft\n4.081121\n1\n2.020178\n\n\nhas_waterfall\n1.133445\n1\n1.064634\n\n\nhas_wildlife\n1.155172\n1\n1.074789\n\n\nroute_type\n165.711333\n2\n3.587881\n\n\nhas_views\n2.786065\n1\n1.669151\n\n\ndifficulty_rating\n1.619944\n1\n1.272770\n\n\nroute_type:has_views\n197.110484\n2\n3.746946\n\n\n\n\n\nCode\nkable(anova(mod_without, mod_with), caption = \"Sum of Squares\")\n\n\n\nSum of Squares\n\n\nRes.Df\nRSS\nDf\nSum of Sq\nF\nPr(&gt;F)\n\n\n\n\n3130\n745.2854\nNA\nNA\nNA\nNA\n\n\n3129\n732.6091\n1\n12.67625\n54.14072\n0\n\n\n\n\n\nCode\naic &lt;- AIC(mod_without, mod_with)\nbIC &lt;- BIC(mod_without, mod_with)\nkable(summary(mod_without)$adj.r.squared - summary(mod_with)$adj.r.squared, caption = \"Difference of Least Squares (without - with)\")\n\n\n\nDifference of Least Squares (without - with)\n\n\nx\n\n\n\n\n-0.0144853\n\n\n\n\n\nCode\nem_w_o &lt;-  emmeans(mod_without, ~ park_name)\nem_w &lt;- emmeans(mod_with, ~ park_name)\n\nsummary &lt;- summary(mod_with)$coefficients[\"difficulty_rating\", ]\n\n\nDifficulty: after running some tests such as vif and compairing models with and without, it is reasonable to keep difficulty in as vif is not greater then 5 and it helps contribute towards a lower least squared error.\nThe attributes we chose include Park name, length of trail, elevation gain, difficulty, route type and weather or not the trail has waterfalls, wildflife or scenic views.\nThe reasoning as to why we included these values is as follows:\n\npark name: this is to establish the leaderboard and help start comparisons\nLength and elevation gain: help separate the rating of the actual trail from what the hiker experiences physically.\nwaterfalls, wildlife, and views: show whether the rating is influenced by external features and not only the physical trail.\nRoute type: lets us test whether a specific route type combined with views changes a trail’s rating.\nDifficulty: Help determine if the difficulty of a hike influences how hikers rate the hike",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#does-the-interaction-belong",
+    "href": "Story_Telling/project1.html#does-the-interaction-belong",
+    "title": "Mapping the wild",
+    "section": "Does the Interaction Belong?",
+    "text": "Does the Interaction Belong?\nTo check the interaction, we use a Type II ANOVA, which tells us whether route type and “has views” together are statistically meaningful in the model. We’ll test at \\(\\alpha\\) = 0.05.\n\n\nCode\ncar::Anova(mod, type = 'II') %&gt;% kable(caption = \"Type II ANOVA\")\n\n\n\nType II ANOVA\n\n\n\nSum Sq\nDf\nF value\nPr(&gt;F)\n\n\n\n\npark_name\n51.9336356\n57\n3.891411\n0.0000000\n\n\nlength_miles\n0.3979909\n1\n1.699834\n0.1924056\n\n\nelevation_gain_ft\n2.3596105\n1\n10.077982\n0.0015151\n\n\ndifficulty_rating\n12.6762505\n1\n54.140723\n0.0000000\n\n\nhas_waterfall\n3.7680029\n1\n16.093276\n0.0000617\n\n\nhas_wildlife\n0.9439737\n1\n4.031746\n0.0447375\n\n\nroute_type\n5.7651857\n2\n12.311658\n0.0000047\n\n\nhas_views\n4.1852502\n1\n17.875355\n0.0000243\n\n\nroute_type:has_views\n1.3223618\n2\n2.823927\n0.0595236\n\n\nResiduals\n732.6091208\n3129\nNA\nNA\n\n\n\n\n\nFor the interaction, the Type II test gives an \\(F\\) statistic of 2.824 and a \\(p\\)-value of 0.0595. Since this is above our significance level, we fail to reject the null and cannot conclude that the interaction is statistically significant. For now we’ll keep the interaction in the model so we can keep exploring the connection.",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#different-trails-different-tails",
+    "href": "Story_Telling/project1.html#different-trails-different-tails",
+    "title": "Mapping the wild",
+    "section": "Different trails? Different tails?",
+    "text": "Different trails? Different tails?\nTo see whether route types differ from each other once the other features are held constant, we compare them pairwise with a Tukey adjustment, using \\(\\alpha\\) = 0.05. (Because of the interaction, these means are averaged over trails with and without views.)\n\n\nCode\nemm_route &lt;- emmeans(mod, ~ route_type)\nas_tibble(emm_route) %&gt;% kable(caption = \"Adjusted mean rating by route type\")\n\n\n\nAdjusted mean rating by route type\n\n\nroute_type\nemmean\nSE\ndf\nlower.CL\nupper.CL\n\n\n\n\nloop\n4.291250\n0.0329477\n3129\n4.226649\n4.355851\n\n\nout and back\n4.210852\n0.0310868\n3129\n4.149899\n4.271804\n\n\npoint to point\n4.491240\n0.0667544\n3129\n4.360353\n4.622127\n\n\n\n\n\nCode\npairs(emm_route, adjust = \"tukey\") %&gt;% as_tibble() %&gt;% kable(caption = \"Tukey Adjusted PairWise Comparison\")\n\n\n\nTukey Adjusted PairWise Comparison\n\n\n\n\n\n\n\n\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nloop - out and back\n0.0803985\n0.0304880\n3129\n2.637059\n0.0228638\n\n\nloop - point to point\n-0.1999902\n0.0672435\n3129\n-2.974120\n0.0083224\n\n\nout and back - point to point\n-0.2803888\n0.0659403\n3129\n-4.252160\n0.0000647\n\n\n\n\n\nThe comparison we care about most is loop vs. out and back. The adjusted mean difference is 0.0804 with a \\(p\\)-value of 0.0229, so the difference is statistically significant at \\(\\alpha\\) = 0.05.\nTo find the most popular route type overall, point-to-point trails have the highest estimated marginal mean. Compared to out and back, the difference is 0.2804 (\\(p\\) &lt; 0.0001), and compared to loops it is 0.2000 (\\(p\\) = 0.0083). Both are significant with the Tukey adjustment. So, holding other factors constant, point-to-point trails are the crowd favorite, and the difference is statistically significant against both of the other route types.",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#complexity-or-scenery",
+    "href": "Story_Telling/project1.html#complexity-or-scenery",
+    "title": "Mapping the wild",
+    "section": "complexity or scenery?",
+    "text": "complexity or scenery?\nNext we want to know whether external factors and the ambiance of the trail influence its rating. That includes waterfalls, wildlife, and views.\n\n\nCode\nemmeans(mod, ~ has_waterfall) %&gt;% pairs(reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"Waterfall effect\")\n\n\n\nWaterfall effect\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\n0.0972656\n0.0242458\n3129\n4.011643\n6.17e-05\n\n\n\n\n\nCode\nemmeans(mod, ~ has_wildlife) %&gt;% pairs(reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"Wildlife effect\")\n\n\n\nWildlife effect\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\n0.0392208\n0.019533\n3129\n2.007921\n0.0447375\n\n\n\n\n\nFor trails with waterfalls, the mean difference is 0.0973, meaning that holding other factors constant, trails with waterfalls are rated higher by 0.0973 on average. This is statistically significant (\\(p\\) &lt; 0.0001 against \\(\\alpha\\) = 0.05).\nFor trails with wildlife, the mean difference is 0.0392. Like waterfalls, the difference is statistically significant, but only just (\\(p\\) = 0.0447).\nFor views, we included the interaction between route type and views, so we break the results down by route type:\n\n\nCode\nemm_views &lt;- emmeans(mod, ~ has_views | route_type)\n\npairs(emm_views, reverse = TRUE) %&gt;% as_tibble() %&gt;% kable(caption = \"view effects for each route\")\n\n\n\nview effects for each route\n\n\n\n\n\n\n\n\n\n\n\ncontrast\nroute_type\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nTRUE - FALSE\nloop\n0.0918290\n0.0470758\n3129\n1.9506612\n0.0511865\n\n\nTRUE - FALSE\nout and back\n0.1738484\n0.0393687\n3129\n4.4159054\n0.0000104\n\n\nTRUE - FALSE\npoint to point\n-0.1070206\n0.1230294\n3129\n-0.8698786\n0.3844335\n\n\n\n\n\nCode\nemmip(mod, route_type ~ has_views, CIs = TRUE) + labs(\n    title = \"Do views help every route type equally?\",\n    x = \"Trail has views\",\n    y = \"Adjusted mean rating\",\n    color = \"Route type\"\n  ) +\n    theme_minimal()\n\n\n\n\n\n\n\n\n\nAs we can see, the results vary by route type:\n\nLoop: the mean difference is 0.0918, but the \\(p\\)-value (0.0512) is just above our significance level, so we can’t conclude the difference is non-zero.\nOut and back: the mean difference is 0.1738 with \\(p\\) &lt; 0.0001. This is statistically significant, so a view can increase the mean rating of out-and-back trails, holding other variables constant.\nPoint to point: the mean difference is -0.1070 with \\(p\\) = 0.3844, which is not statistically significant.\n\nAfter looking at the external factors, views can be quite influential but aren’t consistent across route types. Of the other factors, waterfalls have the larger mean difference and boost ratings. With a mean difference of 0.0973, waterfalls are the most meaningful external factor for mean rating.",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#the-real-best-park",
+    "href": "Story_Telling/project1.html#the-real-best-park",
+    "title": "Mapping the wild",
+    "section": "The Real Best Park",
+    "text": "The Real Best Park\nWhen we look at the raw mean rating by park, there can be bias from differences in trail difficulty and length. We want to find the best park while holding those trail factors constant, so we use the adjusted means from the model.\n\n\nCode\nmin_trails &lt;- 15\ngold_name &lt;- \"Channel Islands National Park\"\nn_by_park &lt;- trails %&gt;% count(park_name, name = \"n_trails\")\n\nemm_park &lt;- emmeans(mod, ~ park_name) %&gt;%\n  as_tibble() %&gt;%\n  left_join(n_by_park, by = \"park_name\") %&gt;%\n  mutate(park_short = str_squish(str_remove(park_name, \"\\\\s*National Park$\"))) %&gt;%\n  arrange(desc(emmean))\n\nemm_ranked  &lt;- emm_park %&gt;% filter(n_trails &gt; min_trails)\ntop_overall &lt;- slice(emm_park, 1)\ngold        &lt;- filter(emm_park, park_name == gold_name)\n\n\n\n\nCode\nemm_park %&gt;%\n  select(park_short, n_trails, emmean, lower.CL, upper.CL) %&gt;%\n  slice_head(n = 5) %&gt;%\n  kable(\n    digits = 2,\n    col.names = c(\"Park\", \"Trails\", \"Adj. mean\", \"Lower CI\", \"Upper CI\"),\n    caption = \"Top 5 parks before filtering by number of trails\"\n  )\n\n\n\nTop 5 parks before filtering by number of trails\n\n\nPark\nTrails\nAdj. mean\nLower CI\nUpper CI\n\n\n\n\nFort Pickens\n2\n4.78\n4.11\n5.45\n\n\nWolf Trap\n1\n4.78\n3.83\n5.73\n\n\nKenai Fjords\n2\n4.76\n4.09\n5.44\n\n\nDry Tortugas\n1\n4.65\n3.70\n5.60\n\n\nChannel Islands\n20\n4.62\n4.40\n4.83\n\n\n\n\n\n\n\nCode\nggplot(emm_ranked,\n       aes(x = emmean, y = reorder(park_short, emmean),\n           color = park_name == gold_name)) +\n  geom_pointrange(aes(xmin = lower.CL, xmax = upper.CL)) +\n  scale_color_manual(values = c(\"grey40\", \"#1b7f5c\"), guide = \"none\") +\n  scale_y_discrete(labels = label_wrap(28)) +\n  labs(\n    title = \"Adjusted mean rating by national park\",\n    subtitle = paste0(\"Parks with more than \", min_trails,\n    \" trails; length, elevation, and trail features held constant\"),\n    x = \"Adjusted mean rating\",\n    y = NULL\n  ) +\n  theme_minimal()\n\n\n\n\n\n\n\n\n\n\n\nCode\n# Channel Islands compared to the average park (effect contrast)\ncontrast(emmeans(mod, ~ park_name), \"eff\") %&gt;%\n  as_tibble() %&gt;%\n  filter(contrast == paste(gold_name, \"effect\")) %&gt;%\n  kable(digits = 4, caption = \"Channel Islands vs. the average park\")\n\n\n\nChannel Islands vs. the average park\n\n\n\n\n\n\n\n\n\n\ncontrast\nestimate\nSE\ndf\nt.ratio\np.value\n\n\n\n\nChannel Islands National Park effect\n0.2856\n0.1092\n3129\n2.6168\n0.0398\n\n\n\n\n\nSeveral parks could claim to be the best. Looking at the full table, Fort Pickens has the highest adjusted mean at 4.78, but its confidence interval overlaps with several other parks. When we say “best park,” we want a park with plenty of trails (more than 15) and consistency (a narrow confidence interval). By that standard, Channel Islands National Park can be considered the gold standard of the national parks. It has a wide variety of trails (20) while maintaining a high adjusted mean rating (4.62).",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html#assumptions-what-assumptions",
+    "href": "Story_Telling/project1.html#assumptions-what-assumptions",
+    "title": "Mapping the wild",
+    "section": "ASSUMPTIONS? What Assumptions?",
+    "text": "ASSUMPTIONS? What Assumptions?\nWhen we fit a model we get a lot of numbers, and we lean on them for several decisions, like p-values, F-statistics, and means. But can we trust those numbers? Let’s check the assumptions behind the model.\n\n\nCode\npar(mfrow = c(2, 2))\nplot(mod)\n\n\n\n\n\n\n\n\n\nLinearity. The residuals vs. fitted plot should show no clear pattern or curve around zero. Ours is roughly flat, so we can assume the linearity assumption is met.\nIndependence. Independence is quite the assumption, since it depends more on context than on numbers. In this case it’s unlikely we fully meet it. Many ratings are user submitted, and trails in the same national park can be influenced by other trails and shared factors. For example, if one trail in a national park has views, it’s likely other trails in that park have views too.\nNormality. The normality assumption is not reasonably met. The Q-Q plot, which we use to check normality, shows left-skewed residuals: the points dip to about -7 at the start of the plot and then follow the line.\nEqual variance. To check equal variance we look at the fitted vs. residual plot again, this time at the spread of the points. The spread shows wider variance towards the center, meaning equal variance is questionable.\n\n\n\n\n\n\nWarning\n\n\n\nBecause the normality and independence assumptions are likely violated, we should be cautious when making predictions for single trails, when interpreting p-values near the cutoff, and when comparing small differences between parks.",
     "crumbs": [
       "Story Telling",
       "Project 1"
