@@ -52,10 +52,10 @@ library(scales)
 
 ``` {r}
 #| label: load-clean
-rel_path <- "project_6/all_trails.json"
-path <- "/Users/mason/Downloads/Fall_26/Stat_230/project_6/all_trails.json"
+rel_path <- "data/all_trails.json"
+path <- "/Users/mason/Documents/GitHub/andermas001.github.io/data/all_trails.json"
 
-trails_raw <- fromJSON(path) %>% as_tibble()
+trails_raw <- fromJSON(rel_path) %>% as_tibble()
 
 trails <- trails_raw %>%
     filter(1 <= average_rating) %>%
