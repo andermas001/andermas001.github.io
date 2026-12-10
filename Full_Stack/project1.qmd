@@ -51,7 +51,7 @@ library(scales)
 ``` {r}
 #| label: load-clean
 rel_path <- "project_6/all_trails.json"
-path <- "data/all_trails.json"
+path <- "/Users/mason/Documents/GitHub/andermas001.github.io/data/all_trails.json"
 
 trails_raw <- fromJSON(path) %>% as_tibble()
 
