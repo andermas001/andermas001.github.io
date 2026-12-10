@@ -6,7 +6,7 @@ date: today
 date-format: long
 format: 
   html:
-    theme: [flatly, custom.scss]
+    theme: flatly
     toc: true
     toc-location: left
     toc-title: "contents"
@@ -237,14 +237,15 @@ ggplot(emm_ranked,
     y = NULL
   ) +
   theme_minimal()
+
 ```
 
 ```{r}
 #| label: gold-contrast
 # Channel Islands compared to the average park (effect contrast)
-contrast(emmeans(mod, ~ park_name), "eff") |>
-  as_tibble() |>
-  filter(contrast == paste(gold_name, "effect")) |>
+contrast(emmeans(mod, ~ park_name), "eff") %>%
+  as_tibble() %>%
+  filter(contrast == paste(gold_name, "effect")) %>%
   kable(digits = 4, caption = "Channel Islands vs. the average park")
 ```
 

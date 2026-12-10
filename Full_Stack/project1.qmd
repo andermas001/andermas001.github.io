@@ -239,9 +239,9 @@ ggplot(emm_ranked,
 ```{r}
 #| label: gold-contrast
 # Channel Islands compared to the average park (effect contrast)
-contrast(emmeans(mod, ~ park_name), "eff") |>
-  as_tibble() |>
-  filter(contrast == paste(gold_name, "effect")) |>
+contrast(emmeans(mod, ~ park_name), "eff") %>%
+  as_tibble() %>%
+  filter(contrast == paste(gold_name, "effect")) %>%
   kable(digits = 4, caption = "Channel Islands vs. the average park")
 ```
 
