@@ -1,86 +1,75 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Mason Anderson: Resume
 ---
 # Mason Anderson
-Physicist, Mathematician, Cambridge professor.
+Student, Data Science..
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="https://www.linkedin.com/in/mason-anderson-2299a93bb/">Linked In</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Learning more about data science and programming.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Data based decision making
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Ai, machine learning, SQL, Python, Rust, Web Development
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2023, 2026`
+__Brigham Young University - Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+`2026 - now`
+__Brigham Young University__
 
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
+- Major: BS Data Science
 
 
 ## Awards
 
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
+`2022`
+Player, *Football State Championship*,  UT
 
 
 
-## Publications
+## Works
 
 <!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
 
-### Journals
+### Projects
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+2026 DS 250 course work.
 
-`1669`
-Lectiones opticæ.
+2026 STAT 230
 
-etc. etc. etc.
+etc.
 
-### Patents
+### Experience
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`2026`
+Transaction Coordinator for Real Estate agent
 
 
-## Occupation
+## Service
 
-`1600`
-__Royal Mint__, London
+`2023 - 2025`
+__Santa Catarina__, Brazil
 
-- Warden
-- Minted coins
+- Full Time Mission
+- Connecting to people
+- Fluent in Portuguese
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+
 
 
 
