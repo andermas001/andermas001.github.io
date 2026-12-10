@@ -25,4 +25,250 @@ execute:
     
 ---
 
-### Paste in a template
+## Can you Quantify popularity
+Hiking is quite a popular hobby, but not all hiking is equall. Some trails see a lot of popularity, activity and can be considered more well liked then others. But the question I have today is can you find a way to measure and reason why these trails are more popular then others? A little sneak peak would show that Channel Islands National Park is the Gold stanard of National Parks.
+
+We will be looking at several variables and attributes of hiking trails and compairing them to a hike's rating to see if we can discover the reasoning behind a trail's success.
+
+
+## Spring cleaning Already?
+As always the first step towards data analysis is cleaning and preparing our data, and this case is no different. we first want to prepare charcter variable by turning them into factors to be easier to run in the model, then we filter cases where mean rating = 0, as these cases can disrupt the model and cause unreliabel results.
+And this is America, so let's use units we're familiar with ie. miles and feet.
+
+
+```{r}
+#packages
+library(tidyverse)
+library(httr2)
+library(emmeans)
+library(car)
+library(broom)
+library(jsonlite)
+library(knitr)
+library(scales)
+```
+
+``` {r}
+#| label: load-clean
+rel_path <- "project_6/all_trails.json"
+path <- "/Users/mason/Downloads/Fall_26/Stat_230/project_6/all_trails.json"
+
+trails_raw <- fromJSON(path) %>% as_tibble()
+
+trails <- trails_raw %>%
+    filter(1 <= average_rating) %>%
+    mutate( length_miles = length_meters / 1609.344,
+    elevation_gain_ft = elevation_gain_meters * 3.28084,
+    park_name = factor(park_name), 
+    route_type = factor(route_type) ) 
+        
+
+n_dropped <- nrow(trails_raw) - nrow(trails)
+```
+
+ ## Building The Model
+
+``` {r}
+#| label: fit-model
+mod <- lm(average_rating ~ park_name + length_miles + elevation_gain_ft  
++ difficulty_rating+ has_waterfall + has_wildlife 
++ route_type * has_views, data = trails)
+
+diff_corelation <- cor(trails[, c("difficulty_rating", "length_miles", "elevation_gain_ft")],
+    use = "complete.obs")
+
+```
+
+Before settling on the model We need to determine if difficulty should stay in the model:
+
+
+``` {r}
+#| label: Testing wether to include Difficulty
+mod_without <- lm(average_rating ~ park_name + length_miles + elevation_gain_ft + has_waterfall + has_wildlife +  route_type * has_views, data = trails)
+
+mod_with <- update(mod_without, . ~ . + difficulty_rating)
+
+kable(vif(mod_with), caption = "VIF verification")
+kable(anova(mod_without, mod_with), caption = "Sum of Squares")
+
+aic <- AIC(mod_without, mod_with)
+bIC <- BIC(mod_without, mod_with)
+kable(summary(mod_without)$adj.r.squared - summary(mod_with)$adj.r.squared, caption = "Difference of Least Squares (without - with)")
+
+em_w_o <-  emmeans(mod_without, ~ park_name)
+em_w <- emmeans(mod_with, ~ park_name)
+
+summary <- summary(mod_with)$coefficients["difficulty_rating", ]
+
+```
+
+Difficulty: after running some tests such as vif and compairing models with and without, it is reasonable to keep difficulty in as vif is not greater then 5 and it helps contribute towards a lower least squared error. 
+
+The attributes we chose include Park name, length of trail, elevation gain, difficulty, route type and weather or not the trail has waterfalls, wildflife or scenic views.
+
+The reasoning as to why we included these values is as follows:
+
+- **park name:** this is to establish the leaderboard and help start comparisons
+- **Length and elevation gain:** help separate the rating of the actual trail from what the hiker experiences physically.
+- **waterfalls, wildlife, and views:** show whether the rating is influenced by external features and not only the physical trail.
+- **Route type:** lets us test whether a specific route type combined with views changes a trail's rating.
+- **Difficulty:** Help determine if the difficulty of a hike influences how hikers rate the hike
+
+## Does the Interaction Belong?
+
+To check the interaction, we use a Type II ANOVA, which tells us whether route type and "has views" together are statistically meaningful in the model. We'll test at $\alpha$ = 0.05.
+
+``` {r}
+car::Anova(mod, type = 'II') %>% kable(caption = "Type II ANOVA")
+```
+
+
+For the interaction, the Type II test gives an $F$ statistic of 2.824 and a $p$-value of 0.0595. Since this is above our significance level, we fail to reject the null and cannot conclude that the interaction is statistically significant. For now we'll keep the interaction in the model so we can keep exploring the connection.
+
+## Different trails? Different tails?
+
+To see whether route types differ from each other once the other features are held constant, we compare them pairwise with a Tukey adjustment, using $\alpha$ = 0.05. (Because of the interaction, these means are averaged over trails with and without views.)
+
+```{r}
+#| label: route-comparison
+emm_route <- emmeans(mod, ~ route_type)
+as_tibble(emm_route) %>% kable(caption = "Adjusted mean rating by route type")
+
+pairs(emm_route, adjust = "tukey") %>% as_tibble() %>% kable(caption = "Tukey Adjusted PairWise Comparison")
+```
+
+
+The comparison we care about most is loop vs. out and back. The adjusted mean difference is 0.0804 with a $p$-value of 0.0229, so the difference is statistically significant at $\alpha$ = 0.05.
+
+To find the most popular route type overall, point-to-point trails have the highest estimated marginal mean. Compared to out and back, the difference is 0.2804 ($p$ < 0.0001), and compared to loops it is 0.2000 ($p$ = 0.0083). Both are significant with the Tukey adjustment. So, holding other factors constant, point-to-point trails are the crowd favorite, and the difference is statistically significant against both of the other route types.
+
+## complexity or scenery?
+
+Next we want to know whether external factors and the ambiance of the trail influence its rating. That includes waterfalls, wildlife, and views.
+
+``` {r}
+#| label: waterfall - wildlife
+
+emmeans(mod, ~ has_waterfall) %>% pairs(reverse = TRUE) %>% as_tibble() %>% kable(caption = "Waterfall effect")
+
+emmeans(mod, ~ has_wildlife) %>% pairs(reverse = TRUE) %>% as_tibble() %>% kable(caption = "Wildlife effect")
+```
+
+For trails with waterfalls, the mean difference is 0.0973, meaning that holding other factors constant, trails with waterfalls are rated higher by 0.0973 on average. This is statistically significant ($p$ < 0.0001 against $\alpha$ = 0.05).
+
+For trails with wildlife, the mean difference is 0.0392. Like waterfalls, the difference is statistically significant, but only just ($p$ = 0.0447).
+
+For views, we included the interaction between route type and views, so we break the results down by route type:
+
+``` {r}
+emm_views <- emmeans(mod, ~ has_views | route_type)
+
+pairs(emm_views, reverse = TRUE) %>% as_tibble() %>% kable(caption = "view effects for each route")
+
+emmip(mod, route_type ~ has_views, CIs = TRUE) + labs(
+    title = "Do views help every route type equally?",
+    x = "Trail has views",
+    y = "Adjusted mean rating",
+    color = "Route type"
+  ) +
+    theme_minimal()
+```
+
+As we can see, the results vary by route type:
+
+
+- **Loop:** the mean difference is 0.0918, but the $p$-value (0.0512) is just above our significance level, so we can't conclude the difference is non-zero.
+- **Out and back:** the mean difference is 0.1738 with $p$ < 0.0001. This is statistically significant, so a view can increase the mean rating of out-and-back trails, holding other variables constant.
+- **Point to point:** the mean difference is -0.1070 with $p$ = 0.3844, which is not statistically significant.
+
+After looking at the external factors, views can be quite influential but aren't consistent across route types. Of the other factors, waterfalls have the larger mean difference and boost ratings. With a mean difference of 0.0973, waterfalls are the most meaningful external factor for mean rating.
+
+
+
+## The Real Best Park
+
+When we look at the raw mean rating by park, there can be bias from differences in trail difficulty and length. We want to find the best park while holding those trail factors constant, so we use the adjusted means from the model.
+
+``` {r}
+min_trails <- 15
+gold_name <- "Channel Islands National Park"
+n_by_park <- trails %>% count(park_name, name = "n_trails")
+
+emm_park <- emmeans(mod, ~ park_name) %>%
+  as_tibble() %>%
+  left_join(n_by_park, by = "park_name") %>%
+  mutate(park_short = str_squish(str_remove(park_name, "\\s*National Park$"))) %>%
+  arrange(desc(emmean))
+
+emm_ranked  <- emm_park %>% filter(n_trails > min_trails)
+top_overall <- slice(emm_park, 1)
+gold        <- filter(emm_park, park_name == gold_name)
+```
+
+```{r}
+#| label: park-top-table
+emm_park %>%
+  select(park_short, n_trails, emmean, lower.CL, upper.CL) %>%
+  slice_head(n = 5) %>%
+  kable(
+    digits = 2,
+    col.names = c("Park", "Trails", "Adj. mean", "Lower CI", "Upper CI"),
+    caption = "Top 5 parks before filtering by number of trails"
+  )
+```
+
+
+```{r}
+#| label: park-leaderboard
+#| fig-height: 7
+ggplot(emm_ranked,
+       aes(x = emmean, y = reorder(park_short, emmean),
+           color = park_name == gold_name)) +
+  geom_pointrange(aes(xmin = lower.CL, xmax = upper.CL)) +
+  scale_color_manual(values = c("grey40", "#1b7f5c"), guide = "none") +
+  scale_y_discrete(labels = label_wrap(28)) +
+  labs(
+    title = "Adjusted mean rating by national park",
+    subtitle = paste0("Parks with more than ", min_trails,
+    " trails; length, elevation, and trail features held constant"),
+    x = "Adjusted mean rating",
+    y = NULL
+  ) +
+  theme_minimal()
+```
+
+```{r}
+#| label: gold-contrast
+# Channel Islands compared to the average park (effect contrast)
+contrast(emmeans(mod, ~ park_name), "eff") |>
+  as_tibble() |>
+  filter(contrast == paste(gold_name, "effect")) |>
+  kable(digits = 4, caption = "Channel Islands vs. the average park")
+```
+
+Several parks could claim to be the best. Looking at the full table, `r top_overall$park_short` has the highest adjusted mean at `r round(top_overall$emmean, 2)`, but its confidence interval overlaps with several other parks. When we say "best park," we want a park with plenty of trails (more than `r min_trails`) and consistency (a narrow confidence interval). By that standard, Channel Islands National Park can be considered the gold standard of the national parks. It has a wide variety of trails (`r gold$n_trails`) while maintaining a high adjusted mean rating (`r round(gold$emmean, 2)`).
+
+
+## ASSUMPTIONS? What Assumptions?
+
+When we fit a model we get a lot of numbers, and we lean on them for several decisions, like p-values, F-statistics, and means. But can we trust those numbers? Let's check the assumptions behind the model.
+
+``` {r}
+#| label: diagnostics
+#| fig-height: 8
+par(mfrow = c(2, 2))
+plot(mod)
+```
+
+**Linearity.** The residuals vs. fitted plot should show no clear pattern or curve around zero. Ours is roughly flat, so we can assume the linearity assumption is met.
+
+**Independence.** Independence is quite the assumption, since it depends more on context than on numbers. In this case it's unlikely we fully meet it. Many ratings are user submitted, and trails in the same national park can be influenced by other trails and shared factors. For example, if one trail in a national park has views, it's likely other trails in that park have views too.
+
+**Normality.** The normality assumption is not reasonably met. The Q-Q plot, which we use to check normality, shows left-skewed residuals: the points dip to about -7 at the start of the plot and then follow the line.
+
+**Equal variance.** To check equal variance we look at the fitted vs. residual plot again, this time at the spread of the points. The spread shows wider variance towards the center, meaning equal variance is questionable.
+
+
+::: {.callout-warning}
+Because the normality and independence assumptions are likely violated, we should be cautious when making predictions for single trails, when interpreting p-values near the cutoff, and when comparing small differences between parks.
+:::
